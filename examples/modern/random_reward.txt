@@ -1,0 +1,26 @@
+// Clean-room random reward example.
+// This demonstrates the design, not a promise of exact syntax for every emulator.
+
+prontera,185,150,4	script	Random Reward Demo	{
+	mes "[Reward Clerk]";
+	mes "A random reward will be selected.";
+
+	// Illustrative random branch.
+	.@roll = rand(1,100);
+
+	if (.@roll <= 60) {
+		getitem 501,5;
+		mes "Common reward.";
+		close;
+	}
+
+	if (.@roll <= 90) {
+		getitem 502,2;
+		mes "Uncommon reward.";
+		close;
+	}
+
+	getitem 503,1;
+	mes "Rare reward!";
+	close;
+}

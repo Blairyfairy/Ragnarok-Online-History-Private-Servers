@@ -1,0 +1,26 @@
+// Clean-room quest-flow example.
+// Demonstrates a classic label-based progression.
+
+prontera,165,150,4	script	Training Quest	{
+	mes "[Trainer]";
+
+	if (#training_done) {
+		mes "You already completed this exercise.";
+		close;
+	}
+
+	mes "Bring me one training token.";
+	next;
+
+	if (countitem(504) < 1) {
+		mes "You do not have the token yet.";
+		close;
+	}
+
+	delitem 504,1;
+	set #training_done,1;
+	getitem 501,5;
+
+	mes "Training complete.";
+	close;
+}

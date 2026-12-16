@@ -1,0 +1,39 @@
+// Clean-room conceptual example.
+// Verify function/array syntax against the exact target emulator revision.
+
+function script ExampleReward {
+	.@choice = getarg(0);
+
+	if (.@choice == 1) {
+		getitem 501,2;
+		return;
+	}
+
+	if (.@choice == 2) {
+		getitem 502,1;
+		return;
+	}
+
+	getitem 503,1;
+	return;
+}
+
+prontera,170,150,4	script	Function Demo	{
+	mes "[Demo]";
+	mes "Choose a reward.";
+	next;
+
+	menu "Basic",L_ONE,"Advanced",L_TWO,"Other",L_OTHER;
+
+L_ONE:
+	callfunc "ExampleReward",1;
+	close;
+
+L_TWO:
+	callfunc "ExampleReward",2;
+	close;
+
+L_OTHER:
+	callfunc "ExampleReward",3;
+	close;
+}
