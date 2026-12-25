@@ -1,0 +1,36 @@
+// Clean-room dungeon controller architecture.
+// Exact instance commands are intentionally omitted so this remains portable.
+
+-	script	ExampleDungeon	-1,{
+
+OnInit:
+	// Define configuration constants in the target emulator's preferred format.
+	end;
+
+OnDungeonStart:
+	// Validate party.
+	// Create dungeon/instance.
+	// Spawn waves.
+	// Set state = ACTIVE.
+	end;
+
+OnWaveClear:
+	// Advance wave counter.
+	// Spawn next wave or boss.
+	end;
+
+OnBossDefeated:
+	// Set state = COMPLETE.
+	// Generate reward.
+	// Announce completion.
+	end;
+
+OnTimeout:
+	// Set state = FAILED.
+	// Clean up monsters and temporary state.
+	end;
+
+OnCleanup:
+	// Release timers and temporary resources.
+	end;
+}

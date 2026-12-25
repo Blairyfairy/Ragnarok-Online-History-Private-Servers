@@ -1,0 +1,31 @@
+// Clean-room modern-style state machine.
+// Replace illustrative quest functions with those supported by the target revision.
+
+prontera,180,150,4	script	Daily Researcher	{
+	mes "[Researcher]";
+
+	// Pseudocode-style structure:
+	// 1. Read today's state.
+	// 2. If complete, stop.
+	// 3. Check required objective.
+	// 4. Consume objective.
+	// 5. Grant reward.
+	// 6. Mark completion.
+
+	if (#daily_research_complete) {
+		mes "Come back tomorrow.";
+		close;
+	}
+
+	if (countitem(504) < 3) {
+		mes "Bring me three research tokens.";
+		close;
+	}
+
+	delitem 504,3;
+	getitem 501,10;
+	set #daily_research_complete,1;
+
+	mes "Research complete.";
+	close;
+}

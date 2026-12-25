@@ -1,0 +1,17 @@
+// Clean-room timer/event example.
+// Timer command syntax varies by emulator revision.
+
+prontera,175,150,4	script	Event Timer Demo	{
+	mes "[Event]";
+	mes "This NPC demonstrates an event controller.";
+	close;
+
+OnInit:
+	// Start-up configuration would go here.
+	end;
+
+OnClock0000:
+	// A daily event could be reset here.
+	announce "Daily event reset.",bc_all;
+	end;
+}

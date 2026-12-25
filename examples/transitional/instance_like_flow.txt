@@ -1,0 +1,27 @@
+// Clean-room instance/dungeon-like controller.
+// This is intentionally schematic: exact instance commands differ by emulator.
+
+-	script	ExampleDungeonController	-1,{
+
+OnInit:
+	// Register event state/configuration.
+	end;
+
+OnDungeonStart:
+	// Create dungeon state.
+	// Spawn monsters.
+	// Start timer.
+	end;
+
+OnDungeonBossDefeated:
+	// Stop timer.
+	// Mark completion.
+	// Enable reward NPC.
+	end;
+
+OnDungeonTimeout:
+	// Remove remaining monsters.
+	// Return players.
+	// Clean temporary state.
+	end;
+}

@@ -1,0 +1,38 @@
+// Clean-room architecture for a larger event.
+// Use this as a design document before translating to exact emulator commands.
+
+-	script	EventArchitecture	-1,{
+
+OnInit:
+	// CONFIG:
+	// duration
+	// map
+	// minimum party size
+	// reward table
+	end;
+
+OnStart:
+	// Validate participants.
+	// Initialize state.
+	// Spawn content.
+	// Start timer.
+	end;
+
+OnProgress:
+	// Check objective.
+	// Advance phase.
+	end;
+
+OnReward:
+	// Select reward.
+	// Grant reward.
+	// Record completion.
+	end;
+
+OnEnd:
+	// Stop timers.
+	// Remove event entities.
+	// Return players.
+	// Clear temporary state.
+	end;
+}

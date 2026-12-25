@@ -1,0 +1,17 @@
+// Clean-room example showing two classic NPC concepts.
+// IDs are illustrative and must be replaced for the target database.
+
+prontera,155,150,4	script	Traveler	{
+	mes "[Traveler]";
+	mes "Where do you want to go?";
+	menu "Town Square",L_TOWN,"Leave",L_END;
+
+L_TOWN:
+	warp "prontera",150,150;
+	end;
+
+L_END:
+	close;
+}
+
+prontera,160,150,4	shop	Example Supply Shop	501:50,502:100,503:250

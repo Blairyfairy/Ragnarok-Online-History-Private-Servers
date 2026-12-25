@@ -1,0 +1,21 @@
+# Conceptual translation
+
+NATIVE/C++ IDEA:
+
+if player has enough tokens:
+    remove tokens
+    give reward
+    mark quest complete
+
+SCRIPT IDEA:
+
+if (countitem(TOKEN) >= 3) {
+    delitem TOKEN,3;
+    getitem REWARD,1;
+    set QUEST_COMPLETE,1;
+}
+
+Important:
+- TOKEN and REWARD are placeholders.
+- QUEST_COMPLETE represents state.
+- Actual commands and variable scopes must be verified for the target emulator.

@@ -1,0 +1,21 @@
+# Study Checklist
+
+- [ ] Identify emulator family.
+- [ ] Identify exact revision/commit.
+- [ ] Determine whether source is C, C++, or mixed during transition.
+- [ ] Identify build system.
+- [ ] Identify database mode.
+- [ ] Identify renewal/pre-renewal configuration.
+- [ ] Locate the script parser.
+- [ ] Locate the script command table.
+- [ ] Locate example NPC scripts.
+- [ ] Inventory commands in an old script.
+- [ ] Inventory variable scopes.
+- [ ] Verify item/monster/map constants.
+- [ ] Port one small NPC.
+- [ ] Test parser errors.
+- [ ] Test interaction.
+- [ ] Test persistence.
+- [ ] Test reload/restart.
+- [ ] Test edge cases.
+- [ ] Only then migrate the larger quest/dungeon.

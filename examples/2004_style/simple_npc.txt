@@ -1,0 +1,19 @@
+// Clean-room historical-style example.
+// Intended to demonstrate the compact command-oriented style common in older scripts.
+
+prontera,150,150,4	script	Old Style Guide	{
+	mes "[Guide]";
+	mes "Welcome to the training grounds.";
+	next;
+	mes "Would you like a basic supply?";
+	menu "Yes",L_GIVE,"No",L_DONE;
+
+L_GIVE:
+	getitem 501,3;
+	mes "Here are three basic supplies.";
+	close;
+
+L_DONE:
+	mes "Perhaps another time.";
+	close;
+}
